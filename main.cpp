@@ -29,18 +29,37 @@ void square_value() {
     (void)square;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int verdant_maple();
-extern void radiant_marble();
-extern void mellow_delta();
-extern void eager_canyon();
+extern "C" void still_kite();
+extern "C" void frost_beacon();
+extern "C" void bright_orbit();
+extern "C" void golden_cove();
 
 int main() {
     average_values();
     is_even();
     count_spaces();
     square_value();
-    radiant_marble();
-    mellow_delta();
-    eager_canyon();
+    mod_cycle();
+    char_frequency();
+    still_kite();
+    frost_beacon();
+    bright_orbit();
+    golden_cove();
     return verdant_maple();
 }
